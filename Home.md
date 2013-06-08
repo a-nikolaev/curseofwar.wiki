@@ -3,11 +3,11 @@
 [![gif-animation](http://i.imgur.com/K2AV6zSs.gif)](http://i.imgur.com/K2AV6zS.gif) 
 [![screenshot3](http://i.imgur.com/QhsgqRbs.png)](http://i.imgur.com/QhsgqRb.png)
 
-**Curse of War** is a fast-paced action strategy game for Linux implemented using ncurses user interface.
+**Curse of War** is a fast-paced action strategy game for Linux implemented using C and ncurses.
 
 Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
 
-Available packages for poopular Linux distributions:
+Available packages for popular Linux distributions:
 * Arch Linux: [AUR package](https://aur.archlinux.org/packages/curseofwar-git/).
 
 If you make a package for your distribution, please send me a link.
