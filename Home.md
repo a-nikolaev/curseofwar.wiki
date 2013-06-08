@@ -1,3 +1,9 @@
+Curse of War is a fast-paced action strategy game for Linux implemented using ncurses user interface.
+
+Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
+
+The game can be installed on Arch Linux with [AUR package](https://aur.archlinux.org/packages/curseofwar-git/).
+
 ##Screenshots
 
 [![screenshot1](http://i.imgur.com/PneUi9Ms.png)](http://i.imgur.com/PneUi9M.png) 
