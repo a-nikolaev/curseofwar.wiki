@@ -1,4 +1,5 @@
-Curse of War is a fast-paced action strategy game for Linux implemented using ncurses user interface.
+## Curse of War 
+is a fast-paced action strategy game for Linux implemented using ncurses user interface.
 
 Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
 
@@ -17,5 +18,3 @@ Watch one recorded game session, and a short "How to play" video:
 
 [![](http://i.imgur.com/4RSZixh.png)](http://youtu.be/EzGuR66gemw) 
 [![](http://i.imgur.com/yxQPCUL.png)](http://youtu.be/Egh3Jw-XafU)
-
-Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
