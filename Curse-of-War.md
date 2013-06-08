@@ -1,0 +1,15 @@
+##Screenshots
+
+[![screenshot1](http://i.imgur.com/PneUi9Ms.png)](http://i.imgur.com/PneUi9M.png) 
+[![screenshot2](http://i.imgur.com/JoVcPvTs.png)](http://i.imgur.com/JoVcPvT.png) 
+[![gif-animation](http://i.imgur.com/K2AV6zSs.gif)](http://i.imgur.com/K2AV6zS.gif) 
+[![screenshot3](http://i.imgur.com/QhsgqRbs.png)](http://i.imgur.com/QhsgqRb.png)
+
+##Videos
+
+Watch one recorded game session, and a short "How to play" video:
+
+[![](http://i.imgur.com/4RSZixh.png)](http://youtu.be/EzGuR66gemw) 
+[![](http://i.imgur.com/yxQPCUL.png)](http://youtu.be/Egh3Jw-XafU)
+
+Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
