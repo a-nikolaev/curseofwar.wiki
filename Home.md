@@ -5,6 +5,9 @@
 
 **Curse of War** is a fast-paced action strategy game for Linux implemented using C and ncurses.
 
+Unlike most RTS, you are not controlling units, but focus on high-level strategic planning: Building infrastructure, securing resources, and moving your armies.
+The core game mechanics turns out to be quite close to WWI-WWII type of warfare, however, there is no explicit reference to any historical period.
+
 Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
 
 Available packages for popular Linux distributions:
@@ -18,3 +21,25 @@ Watch one recorded game session, and a short "How to play" video:
 
 [![](http://i.imgur.com/4RSZixh.png)](http://youtu.be/EzGuR66gemw) 
 [![](http://i.imgur.com/yxQPCUL.png)](http://youtu.be/Egh3Jw-XafU)
+
+##Rules 
+It is better to read the [README](https://github.com/a-nikolaev/curseofwar#readme), but briefly:
+
+1. Cities (`W#W`, `i=i`, and ` n `) increase your country's population
+2. Gold mines (`/$\`) give your gold, which is used to build new cities.
+3. Put flags on the map to move your army. Press space to add and remove flags.
+4. You play as a ruler of the green kingdom.
+5. Enemies have different personality and different approach to control their armies
+6. Game conditions can be adjusted with command line arguments, see $ ./curseofwar -h
+
+##Controls
+
+  `Arrow keys` and `H`, `J`, `K`, `L` are for moving the cursor
+
+  `R` or `V`  to build village -> town -> castle
+
+  `Space`    to add/remove a flag
+
+  `X`        to remove all your flags
+
+  `C`        to remove a half of your flags
