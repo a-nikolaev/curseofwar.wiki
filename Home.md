@@ -43,3 +43,14 @@ It is better to read the [README](https://github.com/a-nikolaev/curseofwar#readm
   `X`        to remove all your flags
 
   `C`        to remove a half of your flags
+
+## Multiplayer
+To start a server for two players:
+    
+    $ ./curseofwar -E 2
+
+To start a client and connect to the server:
+    
+    $ ./curseofwar -C <server's IP> 
+  
+See [README](https://github.com/a-nikolaev/curseofwar#readme) for details.
