@@ -53,4 +53,4 @@ To start a client and connect to the server:
     
     $ ./curseofwar -C <server's IP> 
   
-See [README](https://github.com/a-nikolaev/curseofwar#readme) for details.
+See the last section of the [README](https://github.com/a-nikolaev/curseofwar#readme) file for details.
