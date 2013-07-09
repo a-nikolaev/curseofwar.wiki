@@ -6,7 +6,7 @@
 **Curse of War** is a fast-paced action strategy game for Linux implemented using C and ncurses.
 
 Unlike most RTS, you are not controlling units, but focus on high-level strategic planning: Building infrastructure, securing resources, and moving your armies.
-The core game mechanics turns out to be quite close to WWI-WWII type of warfare, however, there is no explicit reference to any historical period. Currently, multiplayer mode is in development.
+The core game mechanics turns out to be quite close to WWI-WWII type of warfare, however, there is no explicit reference to any historical period.
 
 Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
 
