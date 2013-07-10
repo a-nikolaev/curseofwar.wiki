@@ -8,16 +8,21 @@
 Unlike most RTS, you are not controlling units, but focus on high-level strategic planning: Building infrastructure, securing resources, and moving your armies.
 The core game mechanics turns out to be quite close to WWI-WWII type of warfare, however, there is no explicit reference to any historical period.
 
+**Multiplayer mode** is now available!
+
 Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
 
-Available packages for popular Linux distributions:
+Packages for popular Linux distributions:
 * Arch Linux: [AUR package](https://aur.archlinux.org/packages/curseofwar-git/).
 
 If you make a package for your distribution, please send me a link.
 
 ##Videos
+The most recent video by [gotbletu](http://www.youtube.com/user/gotbletu):
 
-Watch one recorded game session, and a short "How to play" video:
+[![](http://i.imgur.com/mN7lBYi.png)](http://youtu.be/FZH4qbIxpx4) 
+
+One recorded game session, and a short "How to play" video:
 
 [![](http://i.imgur.com/4RSZixh.png)](http://youtu.be/EzGuR66gemw) 
 [![](http://i.imgur.com/yxQPCUL.png)](http://youtu.be/Egh3Jw-XafU)
