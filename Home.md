@@ -10,12 +10,12 @@ The core game mechanics turns out to be quite close to WWI-WWII type of warfare,
 
 **Multiplayer mode** is now available!
 
-Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
-
 Packages for popular Linux distributions:
 * Arch Linux: [AUR package](https://aur.archlinux.org/packages/curseofwar-git/).
 
 If you make a package for your distribution, please send me a link.
+
+Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
 
 ##Videos
 The most recent video by [gotbletu](http://www.youtube.com/user/gotbletu):
