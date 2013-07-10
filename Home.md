@@ -1,4 +1,4 @@
-[![screenshot1](http://i.imgur.com/PneUi9Ms.png)](http://i.imgur.com/PneUi9M.png) 
+![Curse of War logo](http://i.imgur.com/kKYIF2u.png) 
 [![screenshot3](http://i.imgur.com/QhsgqRbs.png)](http://i.imgur.com/QhsgqRb.png)
 [![screenshot2](http://i.imgur.com/JoVcPvTs.png)](http://i.imgur.com/JoVcPvT.png) 
 [![gif-animation](http://i.imgur.com/K2AV6zSs.gif)](http://i.imgur.com/K2AV6zS.gif) 
