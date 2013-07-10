@@ -27,15 +27,25 @@ One recorded game session, and a short "How to play" video:
 [![](http://i.imgur.com/4RSZixh.png)](http://youtu.be/EzGuR66gemw) 
 [![](http://i.imgur.com/yxQPCUL.png)](http://youtu.be/Egh3Jw-XafU)
 
+## Quick start
+ A good and easy mode to start playing:
+
+    $ curseofwar -i4 -q1 -dee
+
+  Or, on a smaller map:
+
+    $ curseofwar -i4 -q1 -dee -W16 -H16
+
+Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best starting location, and `-dee` sets easy difficulty level.
+
 ##Rules 
-It is better to read the [README](https://github.com/a-nikolaev/curseofwar#readme), but briefly:
 
 1. Cities (`W#W`, `i=i`, and ` n `) increase your country's population
 2. Gold mines (`/$\`) give your gold, which is used to build new cities.
 3. Put flags on the map to move your army. Press space to add and remove flags.
 4. You play as a ruler of the green country.
 5. Computer opponents have different personalities and different approach to control their armies
-6. Game conditions can be adjusted with command line arguments, see $ ./curseofwar -h
+6. Game conditions can be adjusted with command line arguments, see `$ ./curseofwar -h`
 
 ##Controls
 
