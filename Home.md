@@ -1,7 +1,7 @@
-![Curse of War logo](http://i.imgur.com/kKYIF2u.png) 
 [![screenshot3](http://i.imgur.com/QhsgqRbs.png)](http://i.imgur.com/QhsgqRb.png)
 [![screenshot2](http://i.imgur.com/JoVcPvTs.png)](http://i.imgur.com/JoVcPvT.png) 
 [![gif-animation](http://i.imgur.com/K2AV6zSs.gif)](http://i.imgur.com/K2AV6zS.gif) 
+![Curse of War logo](http://i.imgur.com/kKYIF2u.png)
 
 **Curse of War** is a fast-paced action strategy game for Linux implemented using C and ncurses.
 
@@ -36,7 +36,7 @@ One recorded game session, and a short "How to play" video:
 
     $ curseofwar -i4 -q1 -dee -W16 -H16
 
-Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best starting location, and `-dee` sets easy difficulty level.
+Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best starting location, and `-dee` sets easy difficulty level of AI. To learn more about these and many other command line arguments, see help `$ curseofwar -h`
 
 ##Rules 
 
@@ -45,7 +45,7 @@ Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best start
 3. Put flags on the map to move your army. Press space to add and remove flags.
 4. You play as a ruler of the green country.
 5. Computer opponents have different personalities and different approach to control their armies
-6. Game conditions can be adjusted with command line arguments, see `$ ./curseofwar -h`
+6. Game conditions can be adjusted with command line arguments, see `$ curseofwar -h`
 
 ##Controls
 
@@ -62,10 +62,10 @@ Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best start
 ## Multiplayer
 To start a server for two players:
     
-    $ ./curseofwar -E 2
+    $ curseofwar -E 2
 
 To start a client and connect to the server:
     
-    $ ./curseofwar -C <server's IP> 
+    $ curseofwar -C <server's IP> 
   
 See the last section of the [README](https://github.com/a-nikolaev/curseofwar#readme) file for details.
