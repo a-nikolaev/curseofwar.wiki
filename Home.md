@@ -14,7 +14,7 @@ Packages for popular Linux distributions:
 * Arch Linux: [AUR package](https://aur.archlinux.org/packages/curseofwar-git/).
 * Ubuntu: [PPA team](https://launchpad.net/~curseofwar). 
 
-If you make a package for your distribution, please send me a link.
+If you make a package for your distribution, please add it to this wiki, or send me a link.
 
 Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
 
