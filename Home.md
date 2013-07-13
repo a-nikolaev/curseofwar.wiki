@@ -14,9 +14,11 @@ Packages for popular Linux distributions:
 * Arch Linux: [AUR package](https://aur.archlinux.org/packages/curseofwar-git/).
 * Ubuntu: [PPA team](https://launchpad.net/~curseofwar). 
 
-If you make a package for your distribution, please add it to this wiki, or send me a link.
+If you make a package for your distribution, please add it to this wiki, or send us a message.
 
-Read full [README](https://github.com/a-nikolaev/curseofwar#readme)
+Read full [README](https://github.com/a-nikolaev/curseofwar#readme).
+
+Also feel free to contact us or follow our news on Twitter: <https://twitter.com/curseofwar>.
 
 ##Videos
 The most recent video by [gotbletu](http://www.youtube.com/user/gotbletu):
@@ -70,3 +72,6 @@ To start a client and connect to the server:
     $ curseofwar -C <server's IP> 
   
 See the last section of the [README](https://github.com/a-nikolaev/curseofwar#readme) file for details.
+
+## Contacts
+Contact us or follow our news [on Twitter](https://twitter.com/curseofwar). 
