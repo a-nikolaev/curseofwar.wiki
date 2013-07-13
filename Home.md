@@ -12,6 +12,7 @@ The core game mechanics turns out to be quite close to WWI-WWII type of warfare,
 
 Packages for popular Linux distributions:
 * Arch Linux: [AUR package](https://aur.archlinux.org/packages/curseofwar-git/).
+* Ubuntu: [PPA team](https://launchpad.net/~curseofwar). 
 
 If you make a package for your distribution, please send me a link.
 
