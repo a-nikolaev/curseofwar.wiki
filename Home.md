@@ -75,3 +75,5 @@ See the last section of the [README](https://github.com/a-nikolaev/curseofwar#re
 
 ## Contacts
 Contact us or follow our news [on Twitter](https://twitter.com/curseofwar). 
+
+Jabber: nikolaev@dukgo.com
