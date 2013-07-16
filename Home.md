@@ -12,6 +12,7 @@ The core game mechanics turns out to be quite close to WWI-WWII type of warfare,
 
 Packages for popular Linux distributions:
 * Arch Linux: [AUR stable](https://aur.archlinux.org/packages/curseofwar/) or [AUR git](https://aur.archlinux.org/packages/curseofwar-git/).
+* CRUX: [port](http://crux.nu/portdb/?a=repo&q=doom)
 * Ubuntu: [PPA team](https://launchpad.net/~curseofwar). 
 
 If you make a package for your distribution, please add it to this wiki, or send us a message.
