@@ -15,6 +15,11 @@ So, I don't really consider diplomacy as a realistic way to improve the game, bu
 ##### Comments and discussion:
 * If you wish, add your comments here
 
+#### 2. Teleports
+Make two distant points connected. Quite easy to implement, and probably fits well. Maybe, you need to find an artifact or develop this technology before using it. I think, one teleport (=two doors) per player should be enough. We can try one-way or two-way teleports, both are interesting options. 
+
+##### Comments and discussion:
+* If you wish, add your comments here
 
 ###Other improvements:
 * Custom maps and campaigns (technically, a folder with maps + some text and rules)
