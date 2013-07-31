@@ -75,6 +75,11 @@ To start a client and connect to the server:
 To play with another person, you start a server, and both players start their clients, connecting to this server (i.e. if you run the server, you should connect to your own IP, `127.0.0.1`). See the last section of the [README](https://github.com/a-nikolaev/curseofwar#readme) file for details.
 
 ## Contacts
-Contact us or follow our news [on Twitter](https://twitter.com/curseofwar). 
 
-Jabber: nikolaev@dukgo.com
+###Development:
+* Mail:   curseofwar-dev@googlegroups.com
+* Jabber: curseofwar-dev@conference.jabber.ru
+
+###General:
+* IRC:    #curseofwar on irc.freenode.net 
+* News [on Twitter](https://twitter.com/curseofwar). 
