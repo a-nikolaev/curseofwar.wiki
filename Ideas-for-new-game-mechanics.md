@@ -21,5 +21,17 @@ Make two distant points connected. Quite easy to implement, and probably fits we
 ##### Comments and discussion:
 * If you wish, add your comments here
 
+#### 3. Altars.
+There are special areas on the map that boost you country in one or another way. The altars are hidden in the mountains (look like **/X\**), so they are controlled the same way as the gold mines. The altars should have both positive and negative effects.
+
+Examples:
+ * _Fury_ (red letter "F") - your people fight better, but money income is lower.
+ * _Greed_ (golden "G") - mines give more gold, but your population growth is slower than normal.
+ * _Sloth_ (blue/cyan? "S") - people grow faster, but they are more peaceful and deal less damage.
+ * ?
+
+##### Comments and discussion:
+* If you wish, add your comments here
+
 ###Other improvements:
 * Custom maps and campaigns (technically, a folder with maps + some text and rules)
