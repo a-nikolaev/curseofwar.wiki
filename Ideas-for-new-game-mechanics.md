@@ -30,6 +30,8 @@ Examples:
  * _Sloth_ (blue/cyan? "S") - people grow faster, but they are more peaceful and deal less damage.
  * ?
 
+More advanced version: In uppercase altars (e.g. "F") the positive effects are stronger than the negative ones. In lowercase altars (e.g. "f") the negative effects are stronger.
+
 ##### Comments and discussion:
 * If you wish, add your comments here
 
