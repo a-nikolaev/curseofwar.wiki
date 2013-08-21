@@ -3,16 +3,20 @@
 [![gif-animation](http://i.imgur.com/K2AV6zSs.gif)](http://i.imgur.com/K2AV6zS.gif) 
 ![Curse of War logo](http://i.imgur.com/kKYIF2u.png)
 
-**Curse of War** is a fast-paced action strategy game for Linux implemented using C and ncurses.
+[![screenshot-sdl1](http://i.imgur.com/i4CgNVes.png)](http://i.imgur.com/i4CgNVe.png) 
+[![screenshot-sdl2](http://i.imgur.com/eUFmyjUs.png)](http://i.imgur.com/eUFmyjU.png) 
+[![screenshot-sdl3](http://i.imgur.com/YM0nYQvs.png)](http://i.imgur.com/YM0nYQv.png)
+
+**Curse of War** is a fast-paced action strategy game for Linux implemented using C and ncurses. SDL version is available since v1.2.
 
 Unlike most RTS, you are not controlling units, but focus on high-level strategic planning: Building infrastructure, securing resources, and moving your armies.
 The core game mechanics turns out to be quite close to WWI-WWII type of warfare, however, there is no explicit reference to any historical period.
 
-**Multiplayer mode** is now available!
+**Multiplayer mode** is avaialble.
 
 Packages for popular Linux distributions:
-* Arch Linux: [AUR stable](https://aur.archlinux.org/packages/curseofwar/) or [AUR git](https://aur.archlinux.org/packages/curseofwar-git/).
-* CRUX: [port](http://crux.nu/portdb/?a=repo&q=doom)
+* Arch Linux: [AUR stable](https://aur.archlinux.org/packages/curseofwar/), [AUR git](https://aur.archlinux.org/packages/curseofwar-git/), and [AUR ncurses+SDL git](https://aur.archlinux.org/packages/curseofwar-with-sdl-git/).
+* CRUX: [ports](http://crux.nu/portdb/?a=repo&q=contrib) in contrib.
 * Ubuntu: [PPA team](https://launchpad.net/~curseofwar). 
 
 If you make a package for your distribution, please add it to this wiki, or send us a message.
