@@ -15,14 +15,16 @@ The core game mechanics turns out to be quite close to WWI-WWII type of warfare,
 **Multiplayer mode** is avaialble.
 
 Packages for popular Linux distributions:
-* Arch Linux: [community](https://www.archlinux.org/packages/community/x86_64/curseofwar/), [AUR git](https://aur.archlinux.org/packages/curseofwar-git/), and [AUR ncurses+SDL git](https://aur.archlinux.org/packages/curseofwar-with-sdl-git/).
-* CRUX: [ports](http://crux.nu/portdb/?a=repo&q=contrib) in contrib.
-* Ubuntu: [PPA team](https://launchpad.net/~curseofwar). 
+* Arch Linux: [[community](https://www.archlinux.org/packages/community/x86_64/curseofwar/)], [AUR git](https://aur.archlinux.org/packages/curseofwar-git/), and [AUR ncurses+SDL git](https://aur.archlinux.org/packages/curseofwar-with-sdl-git/).
+* CRUX: [[contrib](http://crux.nu/portdb/?a=repo&q=contrib)].
+* Debian: [[unstable](http://packages.debian.org/unstable/main/curseofwar)].
+* Ubuntu: [PPA team](https://launchpad.net/~curseofwar), the game is in Ubuntu 13.10 [[universe](http://packages.ubuntu.com/saucy/curseofwar)]. 
 
 If you make a package for your distribution, please add it to this wiki, or send us a message.
 
-Read full [README](https://github.com/a-nikolaev/curseofwar#readme).
-
+**Where to get more information:**  
+The official [Curse of War webpage](http://a-nikolaev.github.io/curseofwar/).  
+Read full [README](https://github.com/a-nikolaev/curseofwar#readme).  
 Also feel free to contact us or follow our news on Twitter: <https://twitter.com/curseofwar>.
 
 ##Videos
