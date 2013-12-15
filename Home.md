@@ -18,7 +18,9 @@ Packages for popular Linux distributions:
 * Arch Linux: [[community](https://www.archlinux.org/packages/community/x86_64/curseofwar/)], [AUR git](https://aur.archlinux.org/packages/curseofwar-git/), and [AUR ncurses+SDL git](https://aur.archlinux.org/packages/curseofwar-with-sdl-git/).
 * CRUX: [[contrib](http://crux.nu/portdb/?a=repo&q=contrib)].
 * Debian: [[unstable](http://packages.debian.org/unstable/main/curseofwar)].
-* Ubuntu: [PPA team](https://launchpad.net/~curseofwar), the game is in Ubuntu 13.10 [[universe](http://packages.ubuntu.com/saucy/curseofwar)]. 
+* Ubuntu: [PPA team](https://launchpad.net/~curseofwar), the game is in Ubuntu 13.10 [[universe]
+(http://packages.ubuntu.com/saucy/curseofwar)]. 
+* Android: [ZShaolin free light xda-dev](http://forum.xda-developers.com/showthread.php?t=2558481) and on the Google market
 
 If you make a package for your distribution, please add it to this wiki, or send us a message.
 
