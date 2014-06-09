@@ -55,7 +55,7 @@ Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best start
 1. Cities (`W#W`, `i=i`, and ` n `) increase your country's population
 2. Gold mines (`/$\`) give your gold, which is used to build new cities.
 3. Put flags on the map to move your army. Press space to add and remove flags.
-4. You play as a ruler of the green country.
+4. You play as the ruler of the green country.
 5. Computer opponents have different personalities and different approach to control their armies
 6. Game conditions can be adjusted with command line arguments, see `$ curseofwar -h`
 
