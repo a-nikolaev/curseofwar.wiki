@@ -50,7 +50,7 @@ One recorded game session, and a short "How to play" video:
 
 Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best starting location, and `-dee` sets easy difficulty level of AI. To learn more about these and many other command line arguments, see help `$ curseofwar -h`
 
-##Rules 
+## Rules 
 
 1. Cities (`W#W`, `i=i`, and ` n `) increase your country's population
 2. Gold mines (`/$\`) give your gold, which is used to build new cities.
@@ -59,7 +59,7 @@ Option `-i` sets inequality level, 4=high, 0=low. `-q1` gives you the best start
 5. Computer opponents have different personalities and different approach to control their armies
 6. Game conditions can be adjusted with command line arguments, see `$ curseofwar -h`
 
-##Controls
+## Controls
 
   `Arrow keys` and `H`, `J`, `K`, `L` are for moving the cursor
 
