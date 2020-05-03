@@ -29,7 +29,7 @@ The official [Curse of War webpage](http://a-nikolaev.github.io/curseofwar/).
 Read full [README](https://github.com/a-nikolaev/curseofwar#readme).  
 Also feel free to contact us or follow our news on Twitter: <https://twitter.com/curseofwar>.
 
-##Videos
+## Videos
 The most recent video by [gotbletu](http://www.youtube.com/user/gotbletu):
 
 [![](http://i.imgur.com/mN7lBYi.png)](http://youtu.be/FZH4qbIxpx4) 
