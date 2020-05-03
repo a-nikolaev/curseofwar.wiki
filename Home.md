@@ -84,10 +84,10 @@ To play with another person, you start a server, and both players start their cl
 
 ## Contacts
 
-###Development:
+### Development:
 * Mail:   curseofwar-dev@googlegroups.com
 * Jabber: curseofwar-dev@conference.jabber.ru
 
-###General:
+### General:
 * IRC:    #curseofwar on irc.freenode.net 
 * News [on Twitter](https://twitter.com/curseofwar). 
